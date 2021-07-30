@@ -7,11 +7,15 @@
 ### Workshops
 - [DEV Git Workflow](https://github.com/duke-electric-vehicles/onboarding/wiki/DEV-Git-Workflow)
 
+***
+
 ## Electrical
 ### Development Setup
 - Electrical 
 ### Workshops
 - Workshop #1
+
+***
 
 ## Mechanical
 ### Development Setup
