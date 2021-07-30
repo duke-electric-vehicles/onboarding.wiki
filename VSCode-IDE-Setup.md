@@ -1,5 +1,3 @@
-# VSCode IDE Setup
-
 After setting your Linux environment with Docker, your only way to write code is through basic text editors from your local machine or terminal editors through the Docker container. If you want a more modern setup with code auto-completion, syntax highlighting, and built in documentation, continue reading.
 
 ## Download VSCode
