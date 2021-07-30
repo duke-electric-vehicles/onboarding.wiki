@@ -1,4 +1,4 @@
-# **Home**
+# [**Home**](https://github.com/duke-electric-vehicles/onboarding/wiki)
 
 ## Software
 ### Development Setup
