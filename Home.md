@@ -1,1 +1,1 @@
-Welcome to the onboarding wiki!
+Welcome to the onboarding wiki! Here you, will find all the resources to properly setup your development environment for every department in DEV. Please follow all of the development environment setup tutorials **carefully**. This will ensure that everyone is on the same page when working on a project and will therefore make it easier to collaborate. 
