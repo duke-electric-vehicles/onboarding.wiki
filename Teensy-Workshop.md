@@ -21,7 +21,7 @@ causes a to be 0 if pin # is below the threshold voltage or to be a 1 if pin # i
 
 Important note: Although the Teensy 3.1 can only output 3.3V for `HIGH`, it can receive inputs of up to 5V. Anything past 5V, however, can damage the board.
 
-##Software
+## Software
 One of the best things about Arduino is the super easy-to-use software.
 Download the Arduino IDE software from https://www.arduino.cc/en/Main/Software
 Upon launching it for the first time, you should be greeted with a “sketch” screen that looks something like this:
@@ -40,7 +40,7 @@ Most commands are fairly straightforward.  Here are some common, useful commands
 
 The best way to get acquainted with the language is to read a couple example Arduino programs and then write your own, Googling as you go.  Check out some of the example sketches in File->Examples->Basics to see how the flow of Arduino programs typically go. You can also find hundreds of pages of Arduino documentation and libraries here: https://www.arduino.cc/reference/en/libraries/.
 
-##Wiring
+## Wiring
 Arduinos are pretty cheap - especially the Chinese knock-offs (or “clones” as people call them).  Don’t be afraid to just try something.  That said, there’s a couple things to always avoid:
 * Never directly connect the GND, 5V, VIN, 3.3V, or any such power pins together.
 *Try to avoid directly connecting any pin directly to any other pin - this is typically not something you would need to do anyway, but if you do, make sure you are not trying to digitalWrite different values to the same wire.  If possible, always put a resistor in the path between 2 otherwise linked pins (this includes a switch connected to GND on one side).
