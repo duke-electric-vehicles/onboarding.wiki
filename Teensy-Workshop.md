@@ -1,5 +1,5 @@
 # Teensy Basics
-NOTE: This workshop was previously designed for Arduino, but has been repurposed for Teensy. You will find, however, that most Arduino-compatible microcontrollers are practically similar.
+NOTE: This workshop was previously designed for Arduino, but is completely compatible with Teensy. You will find, however, that most Arduino-compatible microcontrollers are practically similar.
 
 ## Introduction
 Arduino is an open-source ecosystem for microcontrollers and their peripherals.
@@ -9,13 +9,17 @@ Arduino-style microcontrollers are generally suitable for prototyping only. Many
 If you’re already familiar with Arduinos and basic electronics, skip ahead to the challenges.  Otherwise, keep on reading.  And, of course, I highly recommend using Google when unsure about anything because if you have a question regarding Arduinos; Google is almost guaranteed to have the answer.
 
 ##Hardware
-The standard Arduino board is an Arduino Uno, but we will be using an Arduino Nano instead as it’s a more space-efficient design.  Both use an ATmega328P microcontroller and have several “digital” and “analog” pins.  A digital pin is one which can be either on or off - no in between.  Similarly, it can only read on or off - no in between.  An analog pin can be used just like a digital pin, but can also read the voltage of a pin kind of like a multimeter.
+The standard Arduino board is an Arduino Uno, but we will be using an Teensy 3.1 instead as it is more space-efficient and has higher processing capabilities.  The Teensy has several “digital” and “analog” pins with several capabilities like PWM, touch sensing, and I2C.  A digital pin is one which can be either on or off - no in between.  Similarly, it can only read on or off - no in between.  An analog pin can be used just like a digital pin, but can also read the voltage of a pin kind of like a multimeter.
 
-For a digital pin, on is typically either 3.3V or 5V when writing (5V for an Arduino Uno) and anywhere above 1.7V or so depending on the microcontroller (I think Arduino Uno is actually more like 3V).  Off is, of course, 0V.  For example, turning a pin on via
+For a digital pin, on is typically either 3.3V or 5V when writing (5V for Arduino) and anywhere above 1.7V or so depending on the microcontroller (3.3V for Teensy).  Off is, of course, 0V.  For example, turning a pin on via
 `digitalWrite( #, HIGH );`
 causes the voltage of pin # to be 5V.  Likewise, reading a pin via
 `int a = digitalRead( # );`
 causes a to be 0 if pin # is below the threshold voltage or to be a 1 if pin # is above a threshold voltage.
+
+<Insert wiring diagram for Teensy>
+
+Important note: Although the Teensy 3.1 can only output 3.3V for `HIGH`, it can receive inputs of up to 5V. Anything past 5V, however, can damage the board.
 
 ##Software
 One of the best things about Arduino is the super easy-to-use software.
