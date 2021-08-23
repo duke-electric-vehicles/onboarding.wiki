@@ -14,5 +14,9 @@ Open VSCode. On the left bar, click the extensions icon (or press Ctr+Shift+X). 
 
 The key extension here is the first one, which allows VSCode to connect into the docker container from the host machine and understand code context from within the container (where ROS is installed).
 
-##
+## Attach to Container and Start Coding
+
+After installing the extensions, restart VSCode and startup the DEV docker container. Now click on the button in the bottom left with the two chevrons and select "Attach to Running Container." You should be able to select the running dev container. Now, VSCode is loaded in the container and all files in the container will show up.
+
+Open the `/opt/ros/dev_ws` and code ROS packages with auto-completion!
 
