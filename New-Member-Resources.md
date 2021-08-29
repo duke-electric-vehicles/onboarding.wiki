@@ -9,7 +9,7 @@ Here is an online Linux terminal to start practicing some basic commands:
 
 Follow along with this tutorial using the above Linux terminal to learn some basic (but very useful!) commands:
 
-[Linux Command Tutorial](https://ubuntu.com/tutorials/command-line-for-beginners#4-creating-folders-and-files) 
+[Linux Command Tutorial](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview) 
 
 ## Git and Github
 Our source code is hosted on Github. Github uses a version control software called Git that helps us collaboratively work on software and maintain a changelog. Here is a tutorial on the basics of Git:
