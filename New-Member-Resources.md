@@ -1,0 +1,1 @@
+# Helpful Resources to become familiar with our tech stack
