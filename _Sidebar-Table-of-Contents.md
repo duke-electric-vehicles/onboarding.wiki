@@ -1,5 +1,8 @@
 # [**Home**](https://github.com/duke-electric-vehicles/onboarding/wiki)
 
+## New Member Resources
+- [Resource List](https://github.com/duke-electric-vehicles/onboarding/wiki/New-Member-Resources)
+
 ## Software
 ### Development Setup
 - [Linux and Docker Development Environment Setup](https://github.com/duke-electric-vehicles/onboarding/wiki/Linux-and-Docker-Environment-Setup)
