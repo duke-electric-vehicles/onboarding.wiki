@@ -3,8 +3,12 @@
 ## Linux Command Line
 The Linux Command Line is the foundation for all other software tools we use in DEV. Linux is also widely used throughout Duke CS/ECE courses and in industry.
 
+Here is an online Linux terminal to start practicing some basic commands:
 [Online Linux Terminal](https://linuxcontainers.org/lxd/try-it/)
 
+Follow along with this tutorial using the above Linux terminal to learn some basic (but very useful!) commands:
 [Linux Command Tutorial](https://ubuntu.com/tutorials/command-line-for-beginners#4-creating-folders-and-files) 
 
+## Git and Github
+Our source code is hosted on [Github](github.com). Github uses a version control software called Git that helps us collaboratively work on software and maintain a changelog. Here is a tutorial about 
 [Git Tutorial](https://guides.github.com/activities/hello-world/)
