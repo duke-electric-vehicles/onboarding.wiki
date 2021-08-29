@@ -6,3 +6,4 @@ Please follow all of the development environment setup tutorials **carefully**. 
 
 After the development environment is set up, all students are encouraged to complete the workshops in their respective field. These workshops are designed to help you acclimate to the development environment and collaborate with your peers.
 
+https://guides.github.com/activities/hello-world/
