@@ -13,3 +13,7 @@ Follow along with this tutorial using the above Linux terminal to learn some bas
 Our source code is hosted on Github. Github uses a version control software called Git that helps us collaboratively work on software and maintain a changelog. Here is a tutorial on the basics of Git:
 
 [Git Tutorial](https://guides.github.com/activities/hello-world/)
+
+Additionally, we have our own Git tutorial specifically for our workflow:
+
+[]()
