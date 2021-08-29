@@ -1,6 +1,7 @@
 # Helpful Resources to become familiar with our tech stack
 
-## Linux Command Line
+## Software / ECE
+### Linux Command Line
 The Linux Command Line is the foundation for all other software tools we use in DEV. Linux is also widely used throughout Duke CS/ECE courses and in industry.
 
 Here is an online Linux terminal to start practicing some basic commands:
@@ -11,10 +12,10 @@ Follow along with this tutorial using the above Linux terminal to learn some bas
 
 [Linux Command Tutorial](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview) 
 
-## Setting up your own local Linux environment
+### Setting up your own local Linux environment
 This step is necessary before continuing on with more advanced tutorials, such as Git or ROS. Follow the tutorial [here](https://github.com/duke-electric-vehicles/onboarding/wiki/Linux-and-Docker-Environment-Setup) to setup your own Linux terminal.
 
-## Git and Github
+### Git and Github
 Our source code is hosted on Github. Github uses a version control software called Git that helps us collaboratively work on software and maintain a changelog. Here is a tutorial on the basics of Git:
 
 [Git Tutorial](https://guides.github.com/activities/hello-world/)
@@ -22,3 +23,5 @@ Our source code is hosted on Github. Github uses a version control software call
 Additionally, we have our own Git tutorial specifically for our workflow:
 
 [DEV Git Workflow](https://github.com/duke-electric-vehicles/onboarding/wiki/DEV-Git-Workflow)
+
+## Mechanical
