@@ -10,5 +10,6 @@ Follow along with this tutorial using the above Linux terminal to learn some bas
 [Linux Command Tutorial](https://ubuntu.com/tutorials/command-line-for-beginners#4-creating-folders-and-files) 
 
 ## Git and Github
-Our source code is hosted on [Github](github.com). Github uses a version control software called Git that helps us collaboratively work on software and maintain a changelog. Here is a tutorial about 
+Our source code is hosted on Github. Github uses a version control software called Git that helps us collaboratively work on software and maintain a changelog. Here is a tutorial on the basics of Git:
+
 [Git Tutorial](https://guides.github.com/activities/hello-world/)
