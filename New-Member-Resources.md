@@ -11,6 +11,9 @@ Follow along with this tutorial using the above Linux terminal to learn some bas
 
 [Linux Command Tutorial](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview) 
 
+## Setting up your own local Linux environment
+This step is necessary before continuing on with more advanced tutorials, such as Git or ROS. Follow the tutorial [here](https://github.com/duke-electric-vehicles/onboarding/wiki/Linux-and-Docker-Environment-Setup) to setup your own Linux terminal.
+
 ## Git and Github
 Our source code is hosted on Github. Github uses a version control software called Git that helps us collaboratively work on software and maintain a changelog. Here is a tutorial on the basics of Git:
 
