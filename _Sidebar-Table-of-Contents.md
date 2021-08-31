@@ -10,6 +10,8 @@
 - [VS Code IDE - Teensy Support]()
 ### Workshops
 - [DEV Git Workflow](https://github.com/duke-electric-vehicles/onboarding/wiki/DEV-Git-Workflow)
+### Final Onboarding Project
+- [GPS Simulator](https://github.com/duke-electric-vehicles/onboarding/wiki/GPS-Simulator)
 
 ***
 
