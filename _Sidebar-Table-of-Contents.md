@@ -10,6 +10,9 @@
 - [VS Code IDE - Teensy Support]()
 ### Workshops
 - [DEV Git Workflow](https://github.com/duke-electric-vehicles/onboarding/wiki/DEV-Git-Workflow)
+- [ROS Nodes](https://docs.ros.org/en/foxy/Tutorials/Understanding-ROS2-Nodes.html)
+- [ROS Topics](https://docs.ros.org/en/foxy/Tutorials/Topics/Understanding-ROS2-Topics.html)
+- [ROS Publisher & Subscriber](https://docs.ros.org/en/foxy/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html)
 ### Final Onboarding Project
 - [GPS Simulator](https://github.com/duke-electric-vehicles/onboarding/wiki/GPS-Simulator)
 
