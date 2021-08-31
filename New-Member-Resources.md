@@ -24,4 +24,9 @@ Additionally, we have our own Git tutorial specifically for our workflow:
 
 [DEV Git Workflow](https://github.com/duke-electric-vehicles/onboarding/wiki/DEV-Git-Workflow)
 
+### Robot Operating System (ROS)
+ROS is a programming framework that enables communication between multiple computing devices. Look through the conceptual overviews here:
+[ROS Nodes](https://docs.ros.org/en/foxy/Tutorials/Understanding-ROS2-Nodes.html)
+[ROS Topics](https://docs.ros.org/en/foxy/Tutorials/Topics/Understanding-ROS2-Topics.html)
+
 ## Mechanical
