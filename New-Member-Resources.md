@@ -1,4 +1,4 @@
-# Helpful Resources to become familiar with our tech stack
+# Helpful New Member Resources
 
 ## Software / ECE
 ### Linux Command Line
