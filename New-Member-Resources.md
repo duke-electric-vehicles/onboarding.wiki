@@ -29,5 +29,10 @@ ROS is a programming framework that enables communication between multiple compu
 - [ROS Overview](https://docs.ros.org/en/foxy/index.html)
 - [ROS Nodes](https://docs.ros.org/en/foxy/Tutorials/Understanding-ROS2-Nodes.html)
 - [ROS Topics](https://docs.ros.org/en/foxy/Tutorials/Topics/Understanding-ROS2-Topics.html)
+- [Create Workspace](https://docs.ros.org/en/foxy/Tutorials/Workspace/Creating-A-Workspace.html#ros2workspace)
+- [Create Package](https://docs.ros.org/en/foxy/Tutorials/Creating-Your-First-ROS2-Package.html#createpkg)
+Then, work through creating a publisher and subscriber system. This will involve creating two nodes that communicate with each other over a topic:
+
+[ROS Publisher and Subscriber]()
 
 ## Mechanical
