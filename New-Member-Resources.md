@@ -22,6 +22,10 @@ Additionally, we have our own Git tutorial specifically for our workflow:
 
 [DEV Git Workflow](https://github.com/duke-electric-vehicles/onboarding/wiki/DEV-Git-Workflow)
 
+### Python
+
+In DEV, we will mostly be using Python and C/C++ to create our autonomous algorithms. We will use C/C++ for the lower level hardware devices that directly interface with the motors. But, for higher level autonomous algorithms, including trajectory planning and control loops, we will use Python. If you have zero programming experience, look through this introduction to Python [here](https://www.tutorialspoint.com/python/index.htm).
+
 ### ***Before continuing, make sure you have fully set up your development environment***
 
 ### Robot Operating System (ROS)
