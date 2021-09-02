@@ -20,4 +20,4 @@
 
 ## Mechanical
 ### Workshops
-- [CAD Workshop #1](https://github.com/duke-electric-vehicles/onboarding/wiki/CAD-Workshop)
+- [CAD Workshop #1](https://github.com/duke-electric-vehicles/onboarding/wiki/CAD-Workshop-%231)
