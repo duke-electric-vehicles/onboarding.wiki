@@ -19,6 +19,7 @@
 ***
 
 ## Mechanical
+- [CAD Workshop #1](https://github.com/duke-electric-vehicles/onboarding/wiki/CAD-Workshop)
 ### Development Setup
 - CAD Environment Setup
 ### Workshops
