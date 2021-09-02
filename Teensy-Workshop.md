@@ -30,8 +30,8 @@ Now, we will move onto our first demo: manipulating a linear actuator. First, cr
 This program begins by executing the `void setup` loop and goes line by line sequentially.  Once it reaches the end of `setup`, it will move on to `loop` and go line by line.  When it finished loop, it’ll just go back to the beginning of loop and repeat forever. Note that in this example, there is nothing inside `loop`, therefore only the code in `setup` will execute once and the program will terminate.
 
 Most commands are fairly straightforward. Here is a short explanation for commands used in this program:
-	* `attach(###)` - assigns an output pin to an object. In this case, the motor.
-	* `writeMicroseconds(###)` - outputs a PWM signal with the desired pulse width duration in microseconds. Here, 1500 microseconds corresponds to the motor shaft staying still.
+* `attach(###)` - assigns an output pin to an object. In this case, the motor.
+* `writeMicroseconds(###)` - outputs a PWM signal with the desired pulse width duration in microseconds. Here, 1500 microseconds corresponds to the motor shaft staying still.
 * `delay(###)` - waits for ### ms before proceeding to the next line
 
 
