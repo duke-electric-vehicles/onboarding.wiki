@@ -8,9 +8,9 @@ Arduino-style microcontrollers are generally suitable for prototyping only.  Man
 If you’re already familiar with Arduinos, Teensys, and basic electronics, skip ahead to the challenges.  Otherwise, keep on reading.  And, of course, we highly recommend using google when unsure about anything because if you have a question regarding Teensy, Google is almost guaranteed to have the answer.
 
 # Hardware
-https://pasteboard.co/KgDKBko.png
 
-Source: https://www.pjrc.com/teensy/
+![Source: https://www.pjrc.com/teensy/](https://pasteboard.co/KgDKBko.png)
+
 
 There are several Teensy development boards available, which come in 32-bit or 8-bit architectures. All Teensys are programmed through a micro-USB port and have several input and output (I/O) pins that are capable of using analog and digital signals. A digital signal uses discrete binary logic - either on or off, or `HIGH` and `LOW`. An analog signal, on the other hand, is a continuous voltage signal (think of a multimeter) that ranges from 0V to 3.3V or 5V depending on the microcontroller. 
 For our purposes, we will be using the 32-bit Teensy 3.2 with a 72 MHz Cortex-M4 processor that operates on 3.3V logic. Thus, for digital signals, ‘off’ corresponds to 0V, and ‘on’ corresponds to 3.3V (± some threshold); analog signals range from 0V to 3.3V. It is also important to know that the Teensy pins are tolerant to input signals of up to 5V; anything above that will likely damage the microcontroller.
