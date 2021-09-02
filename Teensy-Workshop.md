@@ -1,9 +1,6 @@
-# Arduino Tutorial (Duke Electric Vehicles)
-Sept. 1, 2018
-Gerry Chen
-
 The purpose of this tutorial is to provide a cursory introduction to the Teensy ecosystem for use in practical control applications.
-## Introduction
+
+# Introduction
 A Teensy is a versatile programmable microcontroller that can be used for countless projects. 
 A microcontroller is essentially a tiny computer which can be programmed and interact with the outside world.  Microcontrollers are typically programmed in C or C++ and their code is generally classified as “embedded software”.  Most microcontrollers have direct access to I/O pins - electrical pins which can be set to output a specific voltage or read a specific voltage.  In the context of electric vehicles, microcontrollers are an integral part of interpreting the state of the system, reading driver input, and performing actions according to what is needed.  Although they don’t carry the brunt of any work, they are the logic which dictates how other systems operate.  Our fuel cell vehicle, Maxwell, had 3 arduino-compatible microcontrollers to control various aspects of the car.
 Arduino-style microcontrollers are generally suitable for prototyping only.  Many of the same ideas and technologies extend to industrial and commercial settings, though.
@@ -19,12 +16,12 @@ For our purposes, we will be using the 32-bit Teensy 3.2 with a 72 MHz Cortex-M4
 
 
 For example, turning a pin on via
-`digitalWrite( #, HIGH );`
+* `digitalWrite( #, HIGH );`
 causes the voltage of pin # to be 3.3V.  Likewise, reading a pin via
-`int a = digitalRead( # );`
+* `int a = digitalRead( # );`
 causes a to be 0 if pin # is below the threshold voltage or to be a 1 if pin # is above a threshold voltage.
 
-## Software
+# Software
 The Teensy platform operates on C/C++ development, and is compatible with the Arduino IDE through the Teensyduino extension. However, the Arduino IDE is impractical to use for development in the long-run, and Teensyduino requires more extensive setup with our ROS environment. As a result, we will be using the PlatformIO extension in Visual Studio Code, which provides cross-platform development for embedded systems. Refer to the [PlatformIO website](https://platformio.org/platformio-ide) for installation and setup.
 
 Now, we will move onto our first demo: manipulating a linear actuator. First, create a new file titled ‘linearActuatorDemo.ino’. Then, copy and paste the code for the tutorial that can be found [here](https://github.com/duke-electric-vehicles/autonomous-vehicle/blob/main/arduino_scripts/linear_actuator_test/linear_actuator_test.ino). 
@@ -45,7 +42,8 @@ Here are some common, useful commands that you may also find useful:
 * analogWrite(#, value) - writes a “PWM” signal to pin # with duty cycle = value/1023
 
 The best way to get acquainted with the language is to read a couple example Arduino programs and then write your own, Googling as you go. You can find a comprehensive list of Arduino examples of various applications [here](https://www.arduino.cc/en/Tutorial/BuiltInExamples).
-## Wiring
+
+# Wiring
 Teensys are pretty cheap - especially the Chinese knock-offs (or “clones” as people call them).  Don’t be afraid to just try something.  That said, there’s a couple things to always avoid:
 Never directly connect the GND, 5V, VIN, 3.3V, or any such power pins together.
 Try to avoid directly connecting any pin directly to any other pin - this is typically not something you would need to do anyway, but if you do, make sure you are not trying to digitalWrite different values to the same wire.  If possible, always put a resistor in the path between 2 otherwise linked pins (this includes a switch connected to GND on one side).
