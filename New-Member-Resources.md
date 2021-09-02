@@ -1,6 +1,11 @@
 # Interested in:
-## Software / ECE? Click [here](# Software / ECE)
-## Mechanical? Click [here](# Mechanical)
+## Software / ECE?
+
+Click [here](# Software / ECE)
+
+## Mechanical?
+
+Click [here](# Mechanical)
 
 ## Software / ECE
 ### Linux Command Line
