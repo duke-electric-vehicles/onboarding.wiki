@@ -1,9 +1,10 @@
-# Interested in:
-## Software / ECE?
+*Interested in:*
+
+Software / ECE?
 
 Click [here](#Software / ECE)
 
-## Mechanical?
+Mechanical?
 
 Click [here](#Mechanical)
 
