@@ -1,0 +1,1 @@
+[parts to CAD](https://drive.google.com/file/d/1Md8NBRWDtHJw5t05gaq2HYuZmZvClPY8/view?usp=sharing)
