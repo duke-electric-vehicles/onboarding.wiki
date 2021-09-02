@@ -48,8 +48,8 @@ The best way to get acquainted with the language is to read a couple example Ard
 Teensys are pretty cheap - especially the Chinese knock-offs (or “clones” as people call them).  Don’t be afraid to just try something.  That said, there’s a couple things to always avoid:
 * Never directly connect the GND, 5V, VIN, 3.3V, or any such power pins together.
 * Try to avoid directly connecting any pin directly to any other pin - this is typically not something you would need to do anyway, but if you do, make  sure you are not trying to digitalWrite different values to the same wire.  If possible, always put a resistor in the path between 2 otherwise linked pins (this includes a switch connected to GND on one side).
-*Always unplug power (includes USB) when rewiring - not only can it break the Arduino, it can even break your laptop (this actually happened to last year’s president (and this year's co-president) though in a slightly more bad-ass way)
-*Never work with stripped wires dangling around - if any wires touch or touch a metal surface or anything like that, again you could be in a bad position.  Try to keep all wires securely socketed in a breadboard.  Avoid alligator clips when possible.
+* Always unplug power (includes USB) when rewiring - not only can it break the Arduino, it can even break your laptop (this actually happened to last year’s president (and this year's co-president) though in a slightly more bad-ass way)
+* Never work with stripped wires dangling around - if any wires touch or touch a metal surface or anything like that, again you could be in a bad position.  Try to keep all wires securely socketed in a breadboard.  Avoid alligator clips when possible.
 
 
 When designing your circuits, consider searching online for circuits which accomplish similar goals if you’re not confident in your electrical skills, or ask us for help and we’d be glad to help you arrive at a circuit that’ll do what you want.
