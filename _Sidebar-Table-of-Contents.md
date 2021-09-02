@@ -13,14 +13,11 @@
 - [ROS Nodes](https://docs.ros.org/en/foxy/Tutorials/Understanding-ROS2-Nodes.html)
 - [ROS Topics](https://docs.ros.org/en/foxy/Tutorials/Topics/Understanding-ROS2-Topics.html)
 - [ROS Publisher & Subscriber](https://docs.ros.org/en/foxy/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html)
+- [Electrical: Teensy Workshop](https://github.com/duke-electric-vehicles/onboarding/wiki/Teensy-Workshop)
+
 ### Final Onboarding Project
 - [GPS Simulator](https://github.com/duke-electric-vehicles/onboarding/wiki/GPS-Simulator)
 
-***
-
 ## Mechanical
-- [CAD Workshop #1](https://github.com/duke-electric-vehicles/onboarding/wiki/CAD-Workshop)
-### Development Setup
-- CAD Environment Setup
 ### Workshops
-- Workshop #2
+- [CAD Workshop #1](https://github.com/duke-electric-vehicles/onboarding/wiki/CAD-Workshop)
