@@ -2,7 +2,7 @@
 
 Software / ECE?
 
-Click [here](#Software / ECE)
+Click [here](#(Software / ECE))
 
 Mechanical?
 
