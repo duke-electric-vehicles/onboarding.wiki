@@ -5,7 +5,9 @@ Computer Aided Design (CAD) is a tool which is often used to design 3D parts.  T
 
 ## CAD Software
 
-Numerous CAD softwares exist.  Popular industry software suites include Creo, Solidworks, and Autodesk.  We at DEV and at Duke in general tend to use Solidworks, but Autodesk is also popular for its ease of accessibility and installation.  Most CAD softwares are very similar so which one you decide to learn first doesn’t make a huge difference.  If you don’t already have Solidworks installed, we’ll recommend that you start out with OnShape (an online platform), Autodesk Inventor (Windows only), or Autodesk Fusion360.  These options are all free for students.
+Numerous CAD softwares exist.  Popular industry software suites include Creo, Solidworks, and Autodesk.  We at DEV and at Duke in general tend to use Solidworks, but Autodesk is also popular for its ease of accessibility and installation.  Most CAD software is very similar so which one you decide to learn first doesn’t make a huge difference.  If you don’t already have Solidworks installed, we’ll recommend that you start out with OnShape (an online platform), Autodesk Inventor (Windows only), or Autodesk Fusion360.  These options are all free for students.
+
+As we move forward throughout the semester, our team will primarily be using Solidworks in conjunction with GrabCAD for version control. We will be distributing a limited number of Solidworks licenses once the sub-team is well-established.
 
 ## Fusion360 Tutorials
 See our YouTube series [here](https://www.youtube.com/playlist?list=PLwUpCGblyp4xC6OpalUCKFdiCLhe-Y28u).
