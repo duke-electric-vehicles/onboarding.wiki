@@ -6,7 +6,8 @@ A microcontroller is essentially a tiny computer which can be programmed and int
 Arduino-style microcontrollers are generally suitable for prototyping only.  Many of the same ideas and technologies extend to industrial and commercial settings, though.
 
 If you’re already familiar with Arduinos, Teensys, and basic electronics, skip ahead to the challenges.  Otherwise, keep on reading.  And, of course, we highly recommend using google when unsure about anything because if you have a question regarding Teensy, Google is almost guaranteed to have the answer.
-## Hardware
+
+# Hardware
 https://pasteboard.co/KgDKBko.png
 
 Source: https://www.pjrc.com/teensy/
