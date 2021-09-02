@@ -1,3 +1,7 @@
+# Interested in:
+## Software / ECE? Click [here](# Software / ECE)
+## Mechanical? Click [here](# Mechanical)
+
 ## Software / ECE
 ### Linux Command Line
 The Linux Command Line is the foundation for all other software tools we use in DEV. Linux is also widely used throughout Duke CS/ECE courses and in industry.
