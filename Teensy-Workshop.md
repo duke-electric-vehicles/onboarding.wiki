@@ -31,16 +31,16 @@ This program begins by executing the `void setup` loop and goes line by line seq
 
 Most commands are fairly straightforward. Here is a short explanation for commands used in this program:
 	* `attach(###)` - assigns an output pin to an object. In this case, the motor.
-	* `writeMicroseconds(###)’ - outputs a PWM signal with the desired pulse width duration in microseconds. Here, 1500 microseconds corresponds to the motor shaft staying still.
+	* `writeMicroseconds(###)` - outputs a PWM signal with the desired pulse width duration in microseconds. Here, 1500 microseconds corresponds to the motor shaft staying still.
 * `delay(###)` - waits for ### ms before proceeding to the next line
 
 
 
 Here are some common, useful commands that you may also find useful:
-* digitalWrite(#, HIGH/LOW) - sets digital pin # high or low
-* digitalRead(#) - reads whether digital pin # is high or low and returns 1 or 0 respectively
-* analogRead(#) - reads the voltage of analog pin # on a scale from 0 to 1023 (linearly maps from 0 to 5V)
-* analogWrite(#, value) - writes a “PWM” signal to pin # with duty cycle = value/1023
+* `digitalWrite(#, HIGH/LOW)` - sets digital pin # high or low
+* `digitalRead(#)` - reads whether digital pin # is high or low and returns 1 or 0 respectively
+* `analogRead(#)` - reads the voltage of analog pin # on a scale from 0 to 1023 (linearly maps from 0 to 5V)
+* `analogWrite(#, value)` - writes a “PWM” signal to pin # with duty cycle = value/1023
 
 The best way to get acquainted with the language is to read a couple example Arduino programs and then write your own, Googling as you go. You can find a comprehensive list of Arduino examples of various applications [here](https://www.arduino.cc/en/Tutorial/BuiltInExamples).
 
