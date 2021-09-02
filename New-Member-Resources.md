@@ -1,12 +1,8 @@
-*Interested in:*
+**Interested in:**
 
-Software / ECE?
+Software / ECE? Click [here](#Software-or-ECE)
 
-Click [here](#Software-or-ECE)
-
-Mechanical?
-
-Click [here](#Mechanical)
+Mechanical? Click [here](#Mechanical)
 
 ## Software or ECE
 ### Linux Command Line
