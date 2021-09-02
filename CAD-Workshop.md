@@ -14,8 +14,9 @@ See our Youtube series [here](https://www.youtube.com/playlist?list=PLwUpCGblyp4
  See our Youtube series [here](https://www.youtube.com/playlist?list=PLUpCGblyp4zc4SJpgJHDn4FL9DkyCHqO
 ).
 
+## CAD Practice
 
-
-[parts to CAD](https://drive.google.com/file/d/1Md8NBRWDtHJw5t05gaq2HYuZmZvClPY8/view?usp=sharing)
+The best way to become proficient at CADing is to design many parts, independently. Learning how to create detailed and organized sketches, properly using built-in features, and developing a good intuition for [design intent](https://www.ptc.com/en/blogs/cad/design-intent-explained) are absolutely crucial to create robust, complicated models. 
+[Here](https://drive.google.com/file/d/1Md8NBRWDtHJw5t05gaq2HYuZmZvClPY8/view?usp=sharing), you can find a list of 20 example designs to practice with by replication. Reverse engineering parts will aid in accurately converting your own ideas into models later on.
 
 _Credits to Gerry Chen, Duke class of 2019._
