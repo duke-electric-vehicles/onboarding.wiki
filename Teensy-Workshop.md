@@ -9,7 +9,7 @@ If you’re already familiar with Arduinos, Teensys, and basic electronics, skip
 
 # Hardware
 
-![Source: https://www.pjrc.com/teensy/](https://pasteboard.co/43cb25f3-2269-483b-821c-50f0258b3450)
+[Source: https://www.pjrc.com/teensy/](https://pasteboard.co/43cb25f3-2269-483b-821c-50f0258b3450)
 
 
 There are several Teensy development boards available, which come in 32-bit or 8-bit architectures. All Teensys are programmed through a micro-USB port and have several input and output (I/O) pins that are capable of using analog and digital signals. A digital signal uses discrete binary logic - either on or off, or `HIGH` and `LOW`. An analog signal, on the other hand, is a continuous voltage signal (think of a multimeter) that ranges from 0V to 3.3V or 5V depending on the microcontroller. 
