@@ -47,3 +47,5 @@ Then, work through creating a publisher and subscriber system. This will involve
 [ROS Publisher and Subscriber](https://docs.ros.org/en/foxy/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html)
 
 ## Mechanical
+
+Click [here](https://github.com/duke-electric-vehicles/onboarding/wiki/CAD-Workshop-%231) for the first CAD workshop.
