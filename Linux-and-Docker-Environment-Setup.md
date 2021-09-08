@@ -10,7 +10,7 @@ Since the macOS is based of Unix (predecessor to Linux), most of the important L
 
 #### Windows
 
-Unlike macOS, Windows does not support Linux natively. However, Microsoft does provide the Windows Subsystem for Linux (WSL). WSL is essentially a command line only virtual machine the runs a full instance of Ubuntu, a common Linux distribution. Follow the instructions [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to install WSL. In step 6, make sure to install **Ubuntu 20.04 LTS** from the Microsoft Store.
+Unlike macOS, Windows does not support Linux natively. However, Microsoft does provide the Windows Subsystem for Linux (WSL). WSL is essentially a command line only virtual machine the runs a full instance of Ubuntu, a common Linux distribution. Follow the instructions [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to install WSL. You will be following the manual installation instructions, and choose to install WSL 2 when prompted. In step 6, make sure to install **Ubuntu 20.04 LTS** from the Microsoft Store.
 
 ### 2. Install Docker
 
