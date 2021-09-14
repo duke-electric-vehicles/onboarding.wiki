@@ -37,7 +37,7 @@ In DEV, we will mostly be using Python and C/C++ to create our autonomous algori
 ### Robot Operating System (ROS)
 ROS is a programming framework that enables communication between multiple computing devices. Look through the conceptual overviews here:
 
-*Important: you do not need to install ROS on your own computer. Just read through these resources to get an understanding of the ROS system.*
+***Important:*** you do not need to install ROS on your own computer. Just read through these resources to get an understanding of the ROS system.
 - [ROS Overview](https://docs.ros.org/en/foxy/index.html)
 - [ROS Nodes](https://docs.ros.org/en/foxy/Tutorials/Understanding-ROS2-Nodes.html)
 - [ROS Topics](https://docs.ros.org/en/foxy/Tutorials/Topics/Understanding-ROS2-Topics.html)
