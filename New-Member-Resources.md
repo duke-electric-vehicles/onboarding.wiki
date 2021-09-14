@@ -36,11 +36,15 @@ In DEV, we will mostly be using Python and C/C++ to create our autonomous algori
 
 ### Robot Operating System (ROS)
 ROS is a programming framework that enables communication between multiple computing devices. Look through the conceptual overviews here:
+
+*Important: you do not need to install ROS on your own computer. Just read through these resources to get an understanding of the ROS system.*
 - [ROS Overview](https://docs.ros.org/en/foxy/index.html)
 - [ROS Nodes](https://docs.ros.org/en/foxy/Tutorials/Understanding-ROS2-Nodes.html)
 - [ROS Topics](https://docs.ros.org/en/foxy/Tutorials/Topics/Understanding-ROS2-Topics.html)
 - [Create Workspace](https://docs.ros.org/en/foxy/Tutorials/Workspace/Creating-A-Workspace.html#ros2workspace)
 - [Create Package](https://docs.ros.org/en/foxy/Tutorials/Creating-Your-First-ROS2-Package.html#createpkg)
+
+Now, head over to the autonomous-vehicle repo [here](https://github.com/duke-electric-vehicles/autonomous-vehicle) and follow the README document there to get started with our Docker images.
 
 Then, work through creating a publisher and subscriber system. This will involve creating two nodes that communicate with each other over a topic:
 
